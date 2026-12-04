@@ -6,7 +6,8 @@
         "-y",
         "ruflo@latest",
         "mcp",
-        "start"
+        "start",
+        "@claude-flow/cli@latest"
       ],
       "env": {
         "npm_config_update_notifier": "false",
